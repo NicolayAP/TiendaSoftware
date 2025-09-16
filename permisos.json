@@ -1,0 +1,13 @@
+{
+  "roles": {
+    "admin": {
+      "acciones": ["crear", "leer", "actualizar", "eliminar"]
+    },
+    "vendedor": {
+      "acciones": ["vender", "leer"]
+    },
+    "cliente": {
+      "acciones": ["leer"]
+    }
+  }
+}
