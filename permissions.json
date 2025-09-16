@@ -1,0 +1,5 @@
+{
+  "admin": ["crear", "actualizar", "eliminar", "listar", "salir"],
+  "vendedor": ["crear", "actualizar", "listar", "salir"],
+  "cliente": ["listar", "salir"]
+}
